@@ -17,6 +17,7 @@ const pageTitle = (id: string): string => {
 
 const pageSection = (id: string): string => {
   if (id === 'home.overview' || id.startsWith('account.')) return 'Start und Konto';
+  if (id.startsWith('ssf.')) return 'Smart Speech Flow';
   if (id.startsWith('admin.')) return 'Verwaltung';
   if (
     ['content.', 'news.', 'events.', 'faq.', 'poi.', 'projects.', 'surveys.',
@@ -27,7 +28,7 @@ const pageSection = (id: string): string => {
   return 'Weitere Bereiche';
 };
 
-const pageSections = ['Start und Konto', 'Inhalte und Medien', 'Verwaltung', 'Weitere Bereiche'];
+const pageSections = ['Start und Konto', 'Inhalte und Medien', 'Verwaltung', 'Smart Speech Flow', 'Weitere Bereiche'];
 const base = process.env.DOCS_BASE_PATH ?? '/sva-studio-user-documentation/';
 
 export default defineConfig({
