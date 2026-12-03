@@ -14,6 +14,6 @@ Wählen Sie unter **Sprachen** eine unterstützte Gastsprache und fügen Sie sie
 
 ## Aufnahmeregeln vorgeben
 
-Unter **Einstellungen** pflegen Sie unter anderem Rechtsgrundlage, Unterschrift und Identitätsprüfung. **Verifikation erforderlich** dokumentiert die vorgesehene fachliche Prüfung der Übersetzung. Die gemeinsame Richtlinie allein aktiviert noch keine Aufnahmen in einem Amt. Die [Hilfe zu Aufzeichnungen](/pages/ssf.tenant-recordings) erläutert die Wirkung jedes Schalters.
+Unter **Einstellungen** pflegen Sie unter anderem Rechtsgrundlage, Unterschrift und Identitätsprüfung. Die gemeinsame Richtlinie allein aktiviert noch keine Aufnahmen in einem Amt. Die [Hilfe zu Aufzeichnungen](/pages/ssf.tenant-recordings) erläutert die Wirkung jedes Schalters.
 
 Unter **Aufbewahrung und Technik** legen Sie die gemeinsame Frist in Stunden, die Frist der Prüfprotokolle und den Zeitstempeldienst fest. Verhindert eine kürzere Protokollfrist in einem Amt die Erhöhung der Aufnahmefrist, zeigt das Studio die betroffenen Ämter. Prüfen Sie deren Werte vor einem erneuten Speicherversuch.
