@@ -8,7 +8,9 @@ pageType: setup
 
 Hier sehen Sie die Inhalte für Smart Speech Flow (SSF), die in Ihrem Studio bearbeitet werden können. Mit entsprechender Berechtigung können Sie Texte und weitere Angaben anpassen.
 
-## Inhalte anpassen
+Bei einer aufgabenbezogenen Navigation beginnen Sie mit der [SSF-Übersicht Ihres Amts](/pages/ssf.tenant-overview). Dort finden Sie die Hilfe zu Sprachen, Aufzeichnungen, Erscheinungsbild und Feedback.
+
+## In der früheren Ansicht „Inhalte V2“ arbeiten
 
 1. Öffnen Sie **SSF-Konfiguration**.
 2. Prüfen Sie im Reiter **Inhalte V2** Logo, Mitarbeitendentexte, Gastsprachen, Rückmeldung und Speicherung von Gesprächsinhalten. Bei einem Feld sehen Sie, ob der angezeigte Wert übernommen oder hier angepasst wurde.
