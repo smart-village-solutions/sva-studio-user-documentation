@@ -14,12 +14,13 @@ Auf dieser Seite legen Sie fest, unter welchen Bedingungen eine Aufnahme angefor
 - **Rechtsgrundlage** legt fest, ob Gäste um Einwilligung gebeten oder über die gesetzliche Grundlage informiert werden. Prüfen Sie dazu den Wortlaut, den Ihre Organisation verwenden möchte.
 - **Unterschrift** legt fest, ob Gäste unterschreiben können oder müssen. Bei **Erforderlich** können Gäste, die nicht unterschreiben können, dies ausdrücklich angeben. SSF hält diesen Fall fest.
 - **Identitätsprüfung** betrifft die Prüfung durch Mitarbeitende. Bei **Erforderlich** müssen sie vor der ersten Aufnahme bestätigen, dass sie die Identität geprüft haben.
-- **Verifikation erforderlich** hält fest, ob die Übersetzungen einer Aufzeichnung fachlich geprüft werden sollen. Der Schalter beauftragt niemanden und sperrt keine Aufnahme. Eine Prüfung für eine konkrete Aufzeichnung wird gesondert in SSF angefordert.
 - Der **Passphrase-Datei-Export und -Import** erlaubt die lokale Ablage der persönlichen Passphrase in einer unverschlüsselten Textdatei. Bewahren Sie sie privat auf. Die Datei enthält weder die Aufnahmen noch den privaten Organisationsschlüssel.
 
 Für einen Zuständigkeitswechsel finden Sie die [Übertragung des Aufzeichnungszugriffs](/pages/ssf.tenant-access-transfers) auf einer eigenen Seite.
 
 ## Wer darf eine Übersetzung prüfen?
+
+Eine fachliche Prüfung der Übersetzung fordern Sie in SSF für eine einzelne archivierte Aufzeichnung an.
 
 Öffnen Sie in der [Benutzerverwaltung das Konto der prüfenden Person](/pages/admin.users.detail). Prüfen Sie deren **Kompetenzsprachen** und unter **Berechtigungen** die wirksamen Rechte. Für eine fachliche Prüfung gibt es das Recht **Aufnahmen prüfen**. **Aufnahmen vereidigt prüfen** ist eine gesonderte Berechtigung. Die Auswahl der Gastsprachen im Amt ersetzt diese Angaben nicht.
 
