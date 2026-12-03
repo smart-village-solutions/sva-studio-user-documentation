@@ -10,7 +10,7 @@ Auf der **Übersicht** sehen Sie den gespeicherten Stand Ihres Amts. Hier könne
 
 ## Wo erledige ich meine Aufgabe?
 
-- Für ein neues Logo oder einen anderen Begrüßungstext öffnen Sie [Erscheinungsbild und Inhalte](/pages/ssf.tenant-appearance).
+- Für ein neues Logo oder andere Texte für Mitarbeitende öffnen Sie [Erscheinungsbild und Inhalte](/pages/ssf.tenant-appearance).
 - Um Gästen eine weitere Sprache anzubieten, öffnen Sie [Sprachen](/pages/ssf.tenant-languages). Einen Fragebogen ändern Sie unter [Feedback](/pages/ssf.tenant-feedback).
 - Für Aufnahmefreigaben, Identitätsprüfung und Aufbewahrungsdauer öffnen Sie [Aufzeichnungen](/pages/ssf.tenant-recordings). „Aktiviert“ zeigt die gespeicherte Richtlinie. Für neue Aufzeichnungen brauchen das Amt und die aufzeichnende Person auch die erforderlichen Schlüssel.
 

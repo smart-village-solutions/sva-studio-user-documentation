@@ -11,7 +11,7 @@ Die **Installationsübersicht** zeigt die gespeicherten öffentlichen Inhalte un
 ## Welche Seite brauche ich?
 
 - Sie möchten Logo, Startseite, Anmeldung oder rechtliche Links für den öffentlichen Einstieg bearbeiten? Öffnen Sie [Standardinhalte](/pages/ssf.system-default-content) und wählen Sie **Installation**.
-- Sie möchten die Begrüßung, den Fragebogen oder Einwilligungstexte für mehrere Ämter vorgeben? Öffnen Sie ebenfalls **Standardinhalte** und wählen Sie **Vorlage für Mandanten**.
+- Sie möchten die Mitarbeitendentexte, den Fragebogen oder Einwilligungstexte für mehrere Ämter vorgeben? Öffnen Sie ebenfalls **Standardinhalte** und wählen Sie **Vorlage für Mandanten**.
 - Sie möchten eine weitere Gastsprache vorsehen, Aufnahmebedingungen festlegen oder die gemeinsame Aufbewahrungsdauer ändern? Öffnen Sie die [Standardkonfiguration](/pages/ssf.system-default-configuration).
 
 Ämter können für einzelne Werte eigene Angaben speichern. Prüfen Sie für ein konkretes Amt den dort angezeigten wirksamen Wert.
